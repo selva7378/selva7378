@@ -17,22 +17,32 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
 
 ### 💼 Work Experience
 
-- **iOS Developer Intern @ RemitBee™** *(Sep 2026 – Present)*
+#### **RemitBee™** — *Mobile Application Engineering & QA Internship*
+*Feb 2026 – Present · Chennai, India (On-site)*
+
+- **iOS Developer Intern** *(Sep 2026 – Present)*
   - Transitioned to native iOS engineering using Swift, SwiftUI, SwiftData, and UIKit through structured hands-on projects.
   - Built 15+ SwiftUI apps featuring `NavigationStack` programmatic routing, custom `ViewModifier`s, animations, and reactive state (`@State`, `@Binding`, `@Observable`, `@FocusState`).
   - Implemented async REST/JSON integration via `URLSession` & `Codable` (CupcakeCorner, Friendface) and offline-first SwiftData persistence (`@Model`, `@Query`, `#Predicate`, cascade relationships).
   - Built UIKit apps (StormViewer) with `UITableViewController`, Storyboards, Auto Layout, and `FileManager`; integrated Create ML / Core ML regression models (BetterRest) and `PhotosPicker` image pipelines.
-- **Android Developer Intern @ RemitBee™** *(Jun 2026 – Aug 2026)*
+
+- **Android Developer Intern — BeeHubHR** *(Jun 2026 – Aug 2026)*
   - Designed and shipped 5 greenfield modules for [BeeHubHR](https://play.google.com/store/apps/details?id=com.beehubhr.android) (Polls & Surveys, OKR & Performance Management, Interactive Org Chart, PDF Document Viewer, Multi-Country Leave & Real-Time Attendance) in 100% Jetpack Compose with Clean Architecture, Coroutines, StateFlow (UDF), and Hilt.
   - Configured R8 code shrinking and ProGuard keep rules across 85+ DTOs, reducing release APK size by ~35% while maintaining a 99.9% crash-free rate.
   - Built a tokenized design system (`AppColors`, `AppSpacing`, `Typography`), led i18n extraction across 96+ files, migrated to Gradle Version Catalogs, engineered 170+ unit/Compose tests (MockK, Turbine), and coordinated Google Play Store releases.
-- **QA Engineer Intern @ RemitBee™** *(Feb 2026 – May 2026)*
+
+- **QA Engineer Intern — BeeHubHR** *(Feb 2026 – May 2026)*
   - Executed manual, smoke, and regression test suites for BeeHubHR across Android, iOS, and web (10+ core modules).
   - Logged and tracked 100+ defect tickets across 2 Jira boards (BAA Mobile & BC Backend/Web) and verified/closed 50+ sprint bug fixes.
   - Validated REST API payloads, headers, and status codes via Postman and performed Figma-to-implementation UI/UX design parity audits.
-- **Android Developer Intern @ Zoho** *(Mar 2024 – Jun 2024)*
-  - Internship at ZOHO Schools for Graduate Studies; gained hands-on experience in Core Java, Kotlin, MySQL/SQLite, and Android development.
-  - Architected and delivered a native Android News Application integrating RESTful endpoints with MVVM architecture and local Room/SQLite caching.
+
+---
+
+#### **Zoho** — *Android Developer Intern*
+*Mar 2024 – Jun 2024 · Chennai, India (On-site)*
+
+- Internship at Zoho Schools for Graduate Studies; gained hands-on experience in Core Java, Kotlin, MySQL/SQLite, and Android development.
+- Architected and delivered a native Android News Application integrating RESTful endpoints with MVVM architecture and local Room/SQLite caching.
 
 ---
 
@@ -50,7 +60,7 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
 
 ### 📱 Published Apps & Projects
 
-- **[BeeHubHR — Enterprise HRMS](https://play.google.com/store/apps/details?id=com.beehubhr.android)**
+- **[BeeHubHR – Enterprise HRMS](https://play.google.com/store/apps/details?id=com.beehubhr.android)**
   - Production HRMS application built with 100% Jetpack Compose and Clean Architecture.
   - Features real-time attendance banners, auto-clockout, dynamic OKR tracking, and tokenized design systems (`AppColors`, `AppSpacing`).
 
@@ -60,7 +70,7 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
 
 - **Email:** selvaganesh7378@gmail.com
 - **Phone:** +91 9344574782
-- **Resume:** [View / Download Resume](https://drive.google.com/file/d/12pN2n7ZJ0wQJTbaMI0myEfHL95lq-Z_r/view?usp=sharing)
+- **Resume:** [View / Download Resume](https://drive.google.com/file/d/12pN2n7ZJ0wQJTBamI0myEfHL95lq-Z_r/view?usp=sharing)
 - **Location:** Madurai / Chennai, Tamil Nadu, India
 
 💡 *"Code, Learn, Repeat"*
