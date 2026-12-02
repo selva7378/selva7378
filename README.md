@@ -27,7 +27,7 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
   - Built UIKit apps (StormViewer) with `UITableViewController`, Storyboards, Auto Layout, and `FileManager`; integrated Create ML / Core ML regression models (BetterRest) and `PhotosPicker` image pipelines.
 
 - **Android Developer Intern — BeeHubHR** *(Jun 2026 – Aug 2026)*
-  - Designed and shipped 5 greenfield modules for [BeeHubHR](https://play.google.com/store/apps/details?id=com.beehubhr.android) (Polls & Surveys, OKR & Performance Management, Interactive Org Chart, PDF Document Viewer, Multi-Country Leave & Real-Time Attendance) in 100% Jetpack Compose with Clean Architecture, Coroutines, StateFlow (UDF), and Hilt.
+  - Designed and shipped 5 greenfield modules for [BeeHubHR](https://play.google.com/store/apps/details?id=com.beehubhr.android.production) (Polls & Surveys, OKR & Performance Management, Interactive Org Chart, PDF Document Viewer, Multi-Country Leave & Real-Time Attendance) in 100% Jetpack Compose with Clean Architecture, Coroutines, StateFlow (UDF), and Hilt.
   - Configured R8 code shrinking and ProGuard keep rules across 85+ DTOs, reducing release APK size by ~35% while maintaining a 99.9% crash-free rate.
   - Built a tokenized design system (`AppColors`, `AppSpacing`, `Typography`), led i18n extraction across 96+ files, migrated to Gradle Version Catalogs, engineered 170+ unit/Compose tests (MockK, Turbine), and coordinated Google Play Store releases.
 
@@ -60,7 +60,7 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
 
 ### 📱 Published Apps & Projects
 
-- **[BeeHubHR – Enterprise HRMS](https://play.google.com/store/apps/details?id=com.beehubhr.android)**
+- **[BeeHubHR – Enterprise HRMS](https://play.google.com/store/apps/details?id=com.beehubhr.android.production)**
   - Production HRMS application built with 100% Jetpack Compose and Clean Architecture.
   - Features real-time attendance banners, auto-clockout, dynamic OKR tracking, and tokenized design systems (`AppColors`, `AppSpacing`).
 
