@@ -1,39 +1,38 @@
 # Hi there! 👋 I'm Selva Ganesh
 
-## 🎯 Mobile App Developer (iOS & Android)
+## 🎯 Native Mobile Application Developer (Android & iOS)
 
-Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, SwiftData) and Android (Kotlin, Jetpack Compose, Clean Architecture) applications, with experience in QA engineering, end-to-end feature delivery, and open-source contributions.
+Mobile Application Developer building native Android (Kotlin, Jetpack Compose, Clean Architecture) and iOS (Swift, UIKit, MVVM) applications, with experience in QA engineering, end-to-end feature delivery, and open-source contributions.
 
 ---
 
 ### 🛠️ Tech Stack & Skills
 
 - **Languages:** Kotlin, Swift, Java, SQL
-- **iOS Development:** SwiftUI, UIKit, SwiftData, Core ML, Create ML, URLSession, Codable, Async/Await, Protocol-Oriented Programming, Storyboards, Auto Layout, FileManager, Xcode
+- **iOS Development:** Swift, UIKit, MVVM, URLSession, Codable, Async/Await, Keychain (Security.framework), App Store Privacy Manifest, Storyboards, Auto Layout, Kingfisher, Lottie, XCTest, Xcode
 - **Android Development:** Jetpack Compose, XML layouts, Clean Architecture (Data/Domain/Presentation), MVVM, UDF, Kotlin Coroutines & StateFlow, Hilt (Dagger), Retrofit 2, OkHttp, Room DB, Jetpack DataStore, ExoPlayer, Glide, Firebase, Gradle Version Catalogs (`libs.versions.toml`), Kotlin DSL, R8/ProGuard
-- **QA, Testing & Tools:** Manual, Smoke & Regression Testing, API Testing (Postman), Jira, Figma Design Parity, MockK, Turbine, JUnit, Mockito, Compose UI Test, Screenshot Testing, Custom Android Lint, Git, GitHub, CI/CD, Google Play Console
+- **QA, Testing & Tools:** Manual, Smoke & Regression Testing, API Testing (Postman), Jira, Figma Design Parity, MockK, Turbine, JUnit, Compose UI Test, Screenshot Testing, Custom Android Lint, Git, GitHub, CI/CD, Google Play Console, TestFlight, App Store Connect
 
 ---
 
 ### 💼 Work Experience
 
-#### **RemitBee™** — *Mobile Application Engineering & QA Internship*
-*Feb 2026 – Present · Chennai, India (On-site)*
+#### RemitBee™ — Native Mobile Application Developer (Android & iOS)
+*Feb 2026 – Present (11 mos) · Chennai, India (On-site)*
 
-- **iOS Developer Intern** *(Sep 2026 – Present)*
-  - Transitioned to native iOS engineering using Swift, SwiftUI, SwiftData, and UIKit through structured hands-on projects.
-  - Built 15+ SwiftUI apps featuring `NavigationStack` programmatic routing, custom `ViewModifier`s, animations, and reactive state (`@State`, `@Binding`, `@Observable`, `@FocusState`).
-  - Implemented async REST/JSON integration via `URLSession` & `Codable` (CupcakeCorner, Friendface) and offline-first SwiftData persistence (`@Model`, `@Query`, `#Predicate`, cascade relationships).
-  - Built UIKit apps (StormViewer) with `UITableViewController`, Storyboards, Auto Layout, and `FileManager`; integrated Create ML / Core ML regression models (BetterRest) and `PhotosPicker` image pipelines.
+- **iOS Developer — BeeHubHR** *(Swift, UIKit, MVVM)*
+  - Configured multi-environment Staging/Production schemes & signing configs; added App Store Privacy Manifest (`CA92.1`), migrated auth tokens to iOS Keychain, and built a `#if DEBUG` `Logger` stripping production logs.
+  - Engineered a shared `URLSession` 401 token-refresh mutex across 8 service modules, multipart upload retry with refreshed tokens, OTP header preservation, and dual object/string error decoding.
+  - Hardening Auth, Attendance auto-clockout, Leave workflows, Admin bulk approvals, Notifications, Legal/Account Deletion, and `XCTest` unit tests for TestFlight & App Store v1.0 release.
 
-- **Android Developer Intern — BeeHubHR** *(Jun 2026 – Aug 2026)*
-  - Designed and shipped 5 greenfield modules for [BeeHubHR](https://play.google.com/store/apps/details?id=com.beehubhr.android.production) (Polls & Surveys, OKR & Performance Management, Interactive Org Chart, PDF Document Viewer, Multi-Country Leave & Real-Time Attendance) in 100% Jetpack Compose with Clean Architecture, Coroutines, StateFlow (UDF), and Hilt.
+- **Android Developer — BeeHubHR**
+  - Designed and shipped 5+ greenfield modules for [BeeHubHR](https://play.google.com/store/apps/details?id=com.beehubhr.android.production) (Polls & Surveys, OKR & Performance Management, Interactive Org Chart, PDF Document Viewer, Multi-Country Leave & Real-Time Attendance) in 100% Jetpack Compose with Clean Architecture, Coroutines, StateFlow (UDF), and Hilt.
   - Configured R8 code shrinking and ProGuard keep rules across 85+ DTOs, reducing release APK size by ~35% while maintaining a 99.9% crash-free rate.
   - Built a tokenized design system (`AppColors`, `AppSpacing`, `Typography`), led i18n extraction across 96+ files, migrated to Gradle Version Catalogs, engineered 170+ unit/Compose tests (MockK, Turbine), and coordinated Google Play Store releases.
 
-- **QA Engineer Intern — BeeHubHR** *(Feb 2026 – May 2026)*
+- **QA Engineer — BeeHubHR**
   - Executed manual, smoke, and regression test suites for BeeHubHR across Android, iOS, and web (10+ core modules).
-  - Logged and tracked 100+ defect tickets across 2 Jira boards (BAA Mobile & BC Backend/Web) and verified/closed 50+ sprint bug fixes.
+  - Logged and tracked 100+ defect tickets across mobile and backend/web Jira boards and verified/closed 50+ sprint bug fixes.
   - Validated REST API payloads, headers, and status codes via Postman and performed Figma-to-implementation UI/UX design parity audits.
 
 ---
@@ -71,6 +70,6 @@ Passionate Mobile App Developer building native iOS (Swift, SwiftUI, UIKit, Swif
 - **Email:** selvaganesh7378@gmail.com
 - **Phone:** +91 9344574782
 - **Resume:** [View / Download Resume](https://drive.google.com/file/d/12pN2n7ZJ0wQJTBamI0myEfHL95lq-Z_r/view?usp=sharing)
-- **Location:** Madurai / Chennai, Tamil Nadu, India
+- **Location:** Madurai, India
 
 💡 *"Code, Learn, Repeat"*
